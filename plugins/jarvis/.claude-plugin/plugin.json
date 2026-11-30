@@ -1,0 +1,13 @@
+{
+  "name": "jarvis",
+  "version": "0.1.0",
+  "description": "Install, start, stop and troubleshoot the J.A.R.V.I.S. voice assistant (a holographic browser UI whose brain is headless Claude Code) without leaving Claude Code.",
+  "author": {
+    "name": "mweorg214",
+    "url": "https://github.com/mweorg214"
+  },
+  "homepage": "https://github.com/mweorg214/jarvis-plugin",
+  "repository": "https://github.com/mweorg214/jarvis-plugin",
+  "license": "MIT",
+  "keywords": ["jarvis", "voice", "assistant", "launcher", "agent-sdk"]
+}

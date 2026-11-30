@@ -1,0 +1,18 @@
+{
+  "name": "jarvis-plugins",
+  "owner": {
+    "name": "mweorg214",
+    "url": "https://github.com/mweorg214"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for the J.A.R.V.I.S. voice assistant."
+  },
+  "plugins": [
+    {
+      "name": "jarvis",
+      "source": "./plugins/jarvis",
+      "description": "Install, start, stop and troubleshoot the J.A.R.V.I.S. voice assistant from inside Claude Code.",
+      "version": "0.1.0"
+    }
+  ]
+}
